@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BALLDROP</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <section id="menu" class="screen">
+    <div class="logo-ball"></div>
+    <h1>BALLDROP</h1>
+    <p>Build the path. Let gravity do the rest.</p>
+    <button id="play" class="btn primary big">Play</button>
+    <button id="to-levels" class="btn">Choose level</button>
+    <p class="credit">Designed &amp; Developed by <span>Adamya Srivastava</span></p>
+  </section>
+
+  <section id="levels" class="screen" hidden>
+    <h2>Choose a level</h2>
+    <div id="level-grid"></div>
+    <button id="levels-back" class="btn">Back</button>
+  </section>
+
+  <section id="game" class="screen" hidden>
+    <header>
+      <button id="btn-levels" class="btn">☰ Levels</button>
+      <div class="title"><strong id="level-title"></strong><span id="level-hint"></span></div>
+      <div class="actions">
+        <button id="btn-undo" class="btn" title="Ctrl+Z">Undo</button>
+        <button id="btn-reset" class="btn" title="Remove all placed objects">Reset</button>
+        <button id="btn-start" class="btn primary" title="Space">▶ Start</button>
+      </div>
+    </header>
+
+    <div id="stage">
+      <canvas id="canvas"></canvas>
+      <div id="overlay" hidden>
+        <div class="card">
+          <h3 id="overlay-title"></h3>
+          <p id="overlay-text"></p>
+          <div class="row">
+            <button id="ov-levels" class="btn">Levels</button>
+            <button id="ov-retry" class="btn">Try again</button>
+            <button id="ov-next" class="btn primary">Next level</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <div id="inventory"></div>
+      <div id="tools">
+        <button class="btn" data-act="left" title="Q">⟲</button>
+        <button class="btn" data-act="right" title="E">⟳</button>
+        <button class="btn" data-act="flip" title="F">Flip</button>
+        <button class="btn" data-act="remove" title="Delete">Remove</button>
+      </div>
+    </footer>
+  </section>
+
+  <script src="js/vendor/matter.min.js"></script>
+  <script src="js/levels.js"></script>
+  <script src="js/physics.js"></script>
+  <script src="js/renderer.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/controls.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
