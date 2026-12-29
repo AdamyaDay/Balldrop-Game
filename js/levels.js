@@ -56,6 +56,17 @@
         { x: 960, y: 520, w: 220, h: 22, angle: -12 }
       ],
       inventory: { conveyor: 1, plank: 2, ramp: 1, bouncy: 1 }
+    },
+    {
+      name: 'Through the Gap',
+      hint: 'Bounce the ball through the gap in the wall, then guide it into the cup.',
+      ball: { x: 216, y: 99 },
+      goal: { x: 982, y: 460 },
+      obstacles: [
+  { x: 546, y: 139, w: 36, h: 278 },
+  { x: 545, y: 545, w: 36, h: 350 }
+],
+inventory: { plank: 1, bouncy: 1, wall: 1 }
     }
   ];
 });
